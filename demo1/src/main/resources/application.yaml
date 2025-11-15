@@ -1,0 +1,29 @@
+spring:
+  ai:
+    deepseek:
+      # api-key可以从官网上申请
+      api-key: sk-xxx
+      chat:
+        options:
+          # 模型名称：
+          model: deepseek-chat
+    mcp:
+      client:
+        request-timeout: 60000
+        stdio:
+          servers-configuration: classpath:/mcp-servers-config.json
+    ollama:
+      embedding:
+        model: nomic-embed-text
+
+#logging:
+#    level:
+#      org:
+#        springframework:
+#          ai:
+#            chat:
+#              client:
+#                advisor: DEBUG
+
+server:
+  port: 8081

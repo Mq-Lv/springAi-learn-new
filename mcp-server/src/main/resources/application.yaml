@@ -1,0 +1,9 @@
+spring:
+  main:
+    banner-mode: off
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        name: my-name-server
+        version: 0.0.1
